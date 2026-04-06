@@ -1,0 +1,6 @@
+#!/Users/huytrannn13/Desktop/Aithucchien/Day-3-Lab-Chatbot-vs-react-agent-main/ai_day3/bin/python
+import sys
+from dotenv.__main__ import cli
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(cli())
